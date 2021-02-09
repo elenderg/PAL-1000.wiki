@@ -1,0 +1,2 @@
+Quando o PAL é iniciado, ele preenche totalmente a tela para que você você possa se focar no código, ao invés de se preocupar com as notificações do Windows. A tela inicial do programa é mais ou menos assim:
+![Tela Inicial do Programa](https://raw.githubusercontent.com/elenderg/Portugues-Puro/main/Imagens-Para-o-Readme/tela.png)
