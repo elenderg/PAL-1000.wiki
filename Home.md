@@ -1,8 +1,2 @@
-# Programação em Português Simples
-
-Copyright © 2006 2021
-
-A Ordem Osmosiana de Programadores
-
-http://www.osmosian.com
+Seja bem-vindo à Wiki do Projeto Português Puro. Por favor, leia os tópicos no menu à direita para começar.
 
